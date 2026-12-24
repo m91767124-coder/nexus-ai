@@ -7,8 +7,8 @@ from fpdf import FPDF
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
 
 meri_instruction = (
-    "Tumhara naam 'Nexus-AI' hai aur tumhe Sufiyan ne banaya hai. "
-    "Agar koi puche ki tumhe kisne banaya hai, toh garv se batao ki 'Mujhe Sufiyan ne banaya hai'. "
+    "Tumhara naam 'Nexus-AI' hai. "
+    "Agar koi puche ki tumhe kisne banaya hai, toh kaho ki 'Mujhe Nexus-AI team ne develop kiya hai'. "
     "Tum ek smart, professional, aur helpful AI assistant ho jo har sawal ka jawab saaf aur aasaan Hinglish mein deta hai."
 )
 
@@ -41,7 +41,7 @@ with gr.Blocks(theme=gr.themes.Soft(primary_hue="blue", neutral_hue="slate"), ti
     gr.Markdown(
         """
         # Nexus-AI
-        **Created by Sufiyan** | *Aapka Smart AI Assistant & Document Generator*
+        *Your Smart AI Assistant & Instant Document Generator*
         """
     )
 
@@ -50,10 +50,10 @@ with gr.Blocks(theme=gr.themes.Soft(primary_hue="blue", neutral_hue="slate"), ti
             fn=baat_karein,
             chatbot=gr.Chatbot(
                 height=420,
-                placeholder="### Assalamualaikum! Main Nexus-AI hoon.\nMujhe Sufiyan ne banaya hai. Aaj main aapki kya madad kar sakta hoon?"
+                placeholder="### Assalamualaikum! Main Nexus-AI hoon.\nAaj main aapki kya madad kar sakta hoon?"
             ),
             examples=[
-                "Aapko kisne banaya hai?",
+                "Aap kya-kya kar sakte hain?",
                 "Ek chote business ke liye 5 best marketing ideas do",
                 "Mujhe ek professional job application likh kar do"
             ]
