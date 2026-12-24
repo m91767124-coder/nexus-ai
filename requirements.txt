@@ -1,2 +1,5 @@
 google-genai
 gradio
+google-genai
+gradio
+fpdf
